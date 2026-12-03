@@ -1,0 +1,16 @@
+{
+    "type": "range_choice",
+    "input": {
+        "type": "min",
+        "left": "sponge-like_cave:rev_star/star_func_x",
+        "right": {
+            "type": "min",
+            "left": "sponge-like_cave:rev_star/star_func_y",
+            "right": "sponge-like_cave:rev_star/star_func_z"
+        }
+    },
+    "max_exclusive": 0.0891938951714,
+    "min_inclusive": -1000000.0,
+    "when_in_range": 0.5,
+    "when_out_of_range": -1.0
+}

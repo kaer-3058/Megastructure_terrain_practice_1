@@ -1,0 +1,6 @@
+{
+    "type": "minecraft:sequence",
+    "sequence": [
+        "sponge-like_cave:set_cave/base"
+    ]
+}

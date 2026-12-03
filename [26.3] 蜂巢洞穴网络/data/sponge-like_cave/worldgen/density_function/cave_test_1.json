@@ -1,0 +1,19 @@
+{
+    "type": "mul",
+    "left": {
+        "type": "max",
+        "left": {
+            "type": "noise",
+            "noise": "sponge-like_cave:cave_cheese",
+            "xz_scale": 0.4,
+            "y_scale": 0.5
+        },
+        "right": {
+            "type": "noise",
+            "noise": "sponge-like_cave:sulfur_cave_gradient",
+            "xz_scale": 0.4,
+            "y_scale": 0.5
+        }
+    },
+    "right": 2.5
+}

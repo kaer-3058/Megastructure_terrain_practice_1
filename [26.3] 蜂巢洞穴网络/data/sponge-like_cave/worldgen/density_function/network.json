@@ -1,0 +1,9 @@
+{
+    "type": "div",
+    "left": {
+        "type": "add",
+        "left": "sponge-like_cave:cave_test_1",
+        "right": "sponge-like_cave:p_star/output"
+    },
+    "right": 2.0
+}

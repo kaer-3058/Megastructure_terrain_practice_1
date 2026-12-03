@@ -1,0 +1,54 @@
+{
+    "type": "add",
+    "left": {
+        "type": "pow",
+        "exponent": "sponge-like_cave:p_star/p",
+        "base": {
+            "type": "abs",
+            "input": {
+                "type": "sub",
+                "left": {
+                    "type": "div",
+                    "left": "sponge-like_cave:p_star/x_mod_",
+                    "right": 15.0
+                },
+                "right": 1.0
+            }
+        }
+    },
+    "right": {
+        "type": "add",
+        "left": {
+            "type": "pow",
+            "exponent": "sponge-like_cave:p_star/p",
+            "base": {
+                "type": "abs",
+                "input": {
+                    "type": "add",
+                    "left": {
+                        "type": "div",
+                        "left": "sponge-like_cave:p_star/y_mod_",
+                        "right": 15.0
+                    },
+                    "right": 0.4
+                }
+            }
+        },
+        "right": {
+            "type": "pow",
+            "exponent": "sponge-like_cave:p_star/p",
+            "base": {
+                "type": "abs",
+                "input": {
+                    "type": "sub",
+                    "left": {
+                        "type": "div",
+                        "left": "sponge-like_cave:p_star/z_mod_",
+                        "right": 15.0
+                    },
+                    "right": 1.0
+                }
+            }
+        }
+    }
+}

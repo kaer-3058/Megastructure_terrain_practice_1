@@ -1,0 +1,53 @@
+{
+    "type": "cache",
+    "input": {
+        "type": "add",
+        "left": 2.07,
+        "right": {
+            "type": "mul",
+            "left": 0.2374100719424,
+            "right": {
+                "type": "noise",
+                "noise": "sponge-like_cave:surface_2",
+                "xz_scale": 0.0,
+                "y_scale": 0.0,
+                "shift_x": {
+                    "type": "mul",
+                    "left": 66.0,
+                    "right": {
+                        "type": "floor",
+                        "input": {
+                            "type": "div",
+                            "left": "minecraft:x",
+                            "right": 66.0
+                        }
+                    }
+                },
+                "shift_y": {
+                    "type": "mul",
+                    "left": 45.0,
+                    "right": {
+                        "type": "floor",
+                        "input": {
+                            "type": "div",
+                            "left": "minecraft:y",
+                            "right": 45.0
+                        }
+                    }
+                },
+                "shift_z": {
+                    "type": "mul",
+                    "left": 66.0,
+                    "right": {
+                        "type": "floor",
+                        "input": {
+                            "type": "div",
+                            "left": "minecraft:z",
+                            "right": 66.0
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

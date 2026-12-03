@@ -1,0 +1,28 @@
+{
+    "type": "sub",
+    "left": {
+        "type": "div",
+        "left": {
+            "type": "add",
+            "left": "minecraft:x",
+            "right": "sponge-like_cave:p_star/perturbation/x"
+        },
+        "right": 2.2
+    },
+    "right": {
+        "type": "mul",
+        "left": 30.0,
+        "right": {
+            "type": "floor",
+            "input": {
+                "type": "div",
+                "left": {
+                    "type": "add",
+                    "left": "minecraft:x",
+                    "right": "sponge-like_cave:p_star/perturbation/x"
+                },
+                "right": 66.0
+            }
+        }
+    }
+}

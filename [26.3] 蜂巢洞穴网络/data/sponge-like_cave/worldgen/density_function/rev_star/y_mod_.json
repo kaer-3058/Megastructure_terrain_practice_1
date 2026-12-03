@@ -1,0 +1,28 @@
+{
+    "type": "sub",
+    "left": {
+        "type": "add",
+        "left": "minecraft:y",
+        "right": "sponge-like_cave:rev_star/perturbation/y"
+    },
+    "right": {
+        "type": "mul",
+        "left": 45.0,
+        "right": {
+            "type": "floor",
+            "input": {
+                "type": "div",
+                "left": {
+                    "type": "add",
+                    "left": {
+                        "type": "add",
+                        "left": "minecraft:y",
+                        "right": "sponge-like_cave:rev_star/perturbation/y"
+                    },
+                    "right": 31.5
+                },
+                "right": 45.0
+            }
+        }
+    }
+}

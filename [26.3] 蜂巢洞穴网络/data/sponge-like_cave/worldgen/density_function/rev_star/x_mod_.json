@@ -1,0 +1,24 @@
+{
+    "type": "sub",
+    "left": {
+        "type": "add",
+        "left": "minecraft:x",
+        "right": "sponge-like_cave:rev_star/perturbation/x"
+    },
+    "right": {
+        "type": "mul",
+        "left": 66.0,
+        "right": {
+            "type": "floor",
+            "input": {
+                "type": "div",
+                "left": {
+                    "type": "add",
+                    "left": "minecraft:x",
+                    "right": "sponge-like_cave:rev_star/perturbation/x"
+                },
+                "right": 66.0
+            }
+        }
+    }
+}

@@ -1,0 +1,53 @@
+{
+    "type": "add",
+    "left": {
+        "type": "pow",
+        "exponent": "sponge-like_cave:rev_star/p",
+        "base": {
+            "type": "abs",
+            "input": {
+                "type": "sub",
+                "left": {
+                    "type": "div",
+                    "left": {
+                        "type": "abs",
+                        "input": {
+                            "type": "sub",
+                            "left": "sponge-like_cave:rev_star/x_mod_",
+                            "right": 33.0
+                        }
+                    },
+                    "right": 22.5
+                },
+                "right": 1.466666666667
+            }
+        }
+    },
+    "right": {
+        "type": "add",
+        "left": 0.0,
+        "right": {
+            "type": "pow",
+            "exponent": "sponge-like_cave:rev_star/p",
+            "base": {
+                "type": "abs",
+                "input": {
+                    "type": "sub",
+                    "left": {
+                        "type": "div",
+                        "left": {
+                            "type": "abs",
+                            "input": {
+                                "type": "sub",
+                                "left": "sponge-like_cave:rev_star/z_mod_",
+                                "right": 33.0
+                            }
+                        },
+                        "right": 22.5
+                    },
+                    "right": 1.466666666667
+                }
+            }
+        }
+    }
+}

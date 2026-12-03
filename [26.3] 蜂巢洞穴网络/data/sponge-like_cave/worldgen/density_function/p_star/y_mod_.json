@@ -1,0 +1,48 @@
+{
+    "type": "sub",
+    "left": {
+        "type": "div",
+        "left": {
+            "type": "add",
+            "left": "minecraft:y",
+            "right": "sponge-like_cave:p_star/perturbation/y"
+        },
+        "right": 1.5
+    },
+    "right": {
+        "type": "mul",
+        "left": {
+            "type": "add",
+            "left": 30.0,
+            "right": "sponge-like_cave:p_star/perturbation/y"
+        },
+        "right": {
+            "type": "floor",
+            "input": {
+                "type": "div",
+                "left": {
+                    "type": "add",
+                    "left": {
+                        "type": "div",
+                        "left": {
+                            "type": "add",
+                            "left": "minecraft:y",
+                            "right": "sponge-like_cave:p_star/perturbation/y"
+                        },
+                        "right": 1.5
+                    },
+                    "right": {
+                        "type": "add",
+                        "left": 21.0,
+                        "right": "sponge-like_cave:p_star/perturbation/y"
+                    }
+                },
+                "right": {
+                    "type": "add",
+                    "left": 30.0,
+                    "right": "sponge-like_cave:p_star/perturbation/y"
+                }
+            }
+        }
+    }
+}

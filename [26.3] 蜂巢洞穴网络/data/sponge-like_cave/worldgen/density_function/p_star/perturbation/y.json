@@ -1,0 +1,13 @@
+{
+    "type": "cache",
+    "input": {
+        "type": "mul",
+        "left": 5.0,
+        "right": {
+            "type": "noise",
+            "noise": "sponge-like_cave:perturbation/p_star.y",
+            "xz_scale": 1.0,
+            "y_scale": 1.0
+        }
+    }
+}
