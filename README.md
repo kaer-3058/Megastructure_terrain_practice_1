@@ -178,10 +178,10 @@ $$
 三维 $L^p$ 球
 
 $$
-\left| x \right|^p+\left| y \right|^p+\left| z \right|^p=r^p\,\,\,\,\,\, p>0
-\\
-\\
+\begin{array}{l}
+\left| x \right|^p+\left| y \right|^p+\left| z \right|^p=r^p\,\,\,\,\,\, p>0 \\
 p<1\text{是星形},\ p=1\text{是菱形},\ p=2\text{是圆形},\ p\rightarrow \infty \text{是正方形}
+\end{array}
 $$
 
 在mathematics里绘制图形：
