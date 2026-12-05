@@ -1,0 +1,28 @@
+{
+    "type": "sub",
+    "left": {
+        "type": "sub",
+        "left": "minecraft:y",
+        "right": 42.0
+    },
+    "right": {
+        "type": "mul",
+        "left": 66.0,
+        "right": {
+            "type": "add",
+            "left": 1.0,
+            "right": {
+                "type": "floor",
+                "input": {
+                    "type": "div",
+                    "left": {
+                        "type": "sub",
+                        "left": "minecraft:y",
+                        "right": 75.0
+                    },
+                    "right": 66.0
+                }
+            }
+        }
+    }
+}

@@ -1,0 +1,5 @@
+{
+    "type": "add",
+    "left": "minecraft:overworld/final_density_old",
+    "right": "solid_ring:main/output"
+}

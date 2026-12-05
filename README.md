@@ -69,6 +69,11 @@
 
 地下巨构
 
+## 圆环
+
+| ![](https://s41.ax1x.com/2026/12/05/pnxTqVe.jpg) | ![](https://s41.ax1x.com/2026/12/05/pnxTHbD.jpg) |
+| ------------------------------------------------ | ------------------------------------------------ |
+
 ------
 
 ## 迷宫的通路/被困概率
@@ -178,7 +183,7 @@ $$
 三维 $L^p$ 球
 
 $$
-\begin{array}{l}
+\begin{array}{}
 \left| x \right|^p+\left| y \right|^p+\left| z \right|^p=r^p\,\,\,\,\,\, p>0 \\
 p<1\text{是星形},\ p=1\text{是菱形},\ p=2\text{是圆形},\ p\rightarrow \infty \text{是正方形}
 \end{array}
@@ -223,6 +228,14 @@ ContourPlot3D[Abs[x]^p + Abs[y]^p + Abs[z]^p == 1, {x, -1, 1}, {y, -1, 1}, {z, -
 视频调节：`亮度：灰暗`
 
 特征：一般能看到两层，高山下能看到三层
+
+### 6.圆环
+
+公式：
+
+$$
+\left| z \right|\leqslant \sqrt{r_{2}^{2}-\left( r_1-\sqrt{x^2+y^2} \right) ^2}
+$$
 
 ## 制作经验总结
 

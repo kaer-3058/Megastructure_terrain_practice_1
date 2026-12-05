@@ -1,0 +1,36 @@
+{
+    "type": "sqrt",
+    "input": {
+        "type": "sub",
+        "left": 144.0,
+        "right": {
+            "type": "square",
+            "input": {
+                "type": "sub",
+                "left": 63.0,
+                "right": {
+                    "type": "sqrt",
+                    "input": {
+                        "type": "add",
+                        "left": {
+                            "type": "square",
+                            "input": {
+                                "type": "sub",
+                                "left": "solid_ring:x_mod_",
+                                "right": 150.0
+                            }
+                        },
+                        "right": {
+                            "type": "square",
+                            "input": {
+                                "type": "sub",
+                                "left": "solid_ring:z_mod_",
+                                "right": 150.0
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

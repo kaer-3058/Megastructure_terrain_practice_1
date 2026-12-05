@@ -1,0 +1,16 @@
+{
+    "type": "sub",
+    "left": "minecraft:x",
+    "right": {
+        "type": "mul",
+        "left": 300.0,
+        "right": {
+            "type": "floor",
+            "input": {
+                "type": "div",
+                "left": "minecraft:x",
+                "right": 300.0
+            }
+        }
+    }
+}

@@ -1,0 +1,19 @@
+{
+    "type": "range_choice",
+    "input": {
+        "type": "sub",
+        "left": {
+            "type": "abs",
+            "input": "solid_ring:y_mod_"
+        },
+        "right": {
+            "type": "mul",
+            "left": "solid_ring:main/input",
+            "right": 0.7
+        }
+    },
+    "max_exclusive": 0.0,
+    "min_inclusive": -1000000.0,
+    "when_in_range": 1000.0,
+    "when_out_of_range": 0.0
+}
